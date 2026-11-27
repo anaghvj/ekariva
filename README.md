@@ -4,7 +4,7 @@ See and control your Android phones, TVs and emulators from your computer. Mirro
 
 **Website:** https://ekariva.avjlabs.in · **Publisher:** [AVJLabs](https://avjlabs.in)
 
-This repository holds the **public releases** of Ekariva (the installed app and its files are still named *Device Hub* while the rename is in progress), plus the place to report bugs and security problems. The source code is not public yet.
+This repository holds the **public releases** of Ekariva (the full product name is *Ekariva – Device Hub*), plus the place to report bugs and security problems. The source code is not public yet.
 
 ## Download
 
@@ -12,8 +12,8 @@ Get the latest version from **[Releases](https://github.com/anaghvj/ekariva/rele
 
 | Platform | Status | File |
 |---|---|---|
-| Windows 10 or 11 (64-bit) | Early build | `DeviceHub-<version>-windows-x64.msi` |
-| Linux x86_64: Ubuntu 22.04+, Debian 12+, Fedora 38+, RHEL / Rocky / Alma 9, openSUSE | Early build | `DeviceHub-<version>-linux-amd64.deb` or `DeviceHub-<version>-linux-x86_64.rpm` |
+| Windows 10 or 11 (64-bit) | Early build | `Ekariva-Device-Hub-<version>-windows-x64.msi` |
+| Linux x86_64: Ubuntu 22.04+, Debian 12+, Fedora 38+, RHEL / Rocky / Alma 9, openSUSE | Early build | `Ekariva-Device-Hub-<version>-linux-amd64.deb` or `Ekariva-Device-Hub-<version>-linux-x86_64.rpm` |
 | macOS 14 or later | Coming soon | — |
 
 "Early build" means the app works but has not yet been tested widely on real machines. Please [report anything that goes wrong](https://github.com/anaghvj/ekariva/issues).
@@ -22,9 +22,9 @@ Get the latest version from **[Releases](https://github.com/anaghvj/ekariva/rele
 
 **Windows.** The installer is not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**. It installs for your user only and needs no administrator rights. If Windows Firewall asks, allow it on **Private networks** so phones and TVs on Wi-Fi work.
 
-**Linux.** Install the `.deb` (`sudo apt install ./DeviceHub-*-linux-amd64.deb`) or the `.rpm` (`sudo dnf install ./DeviceHub-*-linux-x86_64.rpm`). The `.deb` also installs the USB rules for Android phones and asks for your password once; for the `.rpm`, the app's Setup Assistant installs them the first time (one more password prompt). The packages are not signed yet.
+**Linux.** Install the `.deb` (`sudo apt install ./Ekariva-Device-Hub-*-linux-amd64.deb`) or the `.rpm` (`sudo dnf install ./Ekariva-Device-Hub-*-linux-x86_64.rpm`). The `.deb` also installs the USB rules for Android phones and asks for your password once; for the `.rpm`, the app's Setup Assistant installs them the first time (one more password prompt). The packages are not signed yet.
 
-**Your phone.** Turn on Developer options and USB debugging, then connect it by USB or Wi-Fi. Ekariva can install **Hub Companion**, a small app that lets you decide what each computer may do on your phone.
+**Your phone.** Turn on Developer options and USB debugging, then connect it by USB or Wi-Fi. Ekariva can install **Ekariva Hub Companion**, a small app that lets you decide what each computer may do on your phone.
 
 Full steps are on the [download page](https://ekariva.avjlabs.in/download.html).
 
@@ -36,7 +36,7 @@ Every release has `SHA256SUMS-windows.txt` and `SHA256SUMS-linux.txt`. Compare t
 # Linux / macOS
 sha256sum -c --ignore-missing SHA256SUMS-linux.txt
 # Windows (PowerShell)
-Get-FileHash .\DeviceHub-*-windows-x64.msi -Algorithm SHA256
+Get-FileHash .\Ekariva-Device-Hub-*-windows-x64.msi -Algorithm SHA256
 ```
 
 Ekariva checks for updates with a file (`appcast.json`) signed by the project's release key, and checks every update against that signature and its SHA-256 before installing. Updates are downloaded in the background on Windows and Linux and installed only after you agree; you can turn update checks off in Settings.
